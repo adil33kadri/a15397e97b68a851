@@ -1,0 +1,356 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1440
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.55,0:00:03.28,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:00:21.21,0:00:23.98,Default,,0,0,0,,Brave champions\Nof the Halcyon Worlds
+Dialogue: 0,0:00:23.98,0:00:27.65,Default,,0,0,0,,your quest for the throne\Nof our galaxy-spanning empire
+Dialogue: 0,0:00:27.65,0:00:30.42,Default,,0,0,0,,is nearly complete.\NYou are all that remain.
+Dialogue: 0,0:00:30.41,0:00:33.18,Default,,0,0,0,,'Those not worthy\Nhave been eliminated.'
+Dialogue: 0,0:00:33.18,0:00:36.01,Default,,0,0,0,,But there is a final challenge\Nthat will decide
+Dialogue: 0,0:00:36.01,0:00:39.34,Default,,0,0,0,,which of you\Nwill be named emperor.
+Dialogue: 0,0:00:39.35,0:00:42.92,Default,,0,0,0,,Sire, we have conquered\Nfaraway planets
+Dialogue: 0,0:00:42.91,0:00:44.84,Default,,0,0,0,,decimated entire nations
+Dialogue: 0,0:00:44.85,0:00:48.92,Default,,0,0,0,,and slain some of the most\Nfearsome beasts among the stars.
+Dialogue: 0,0:00:48.91,0:00:51.51,Default,,0,0,0,,Tell me, my liege, what next?
+Dialogue: 0,0:00:51.51,0:00:53.84,Default,,0,0,0,,Name the task,\Nand it shall be done.
+Dialogue: 0,0:00:53.85,0:00:56.08,Default,,0,0,0,,[grumbling]
+Dialogue: 0,0:00:56.08,0:00:57.35,Default,,0,0,0,,Enough!
+Dialogue: 0,0:00:57.35,0:01:00.02,Default,,0,0,0,,For he who would claim\Nthe throne
+Dialogue: 0,0:01:00.01,0:01:02.38,Default,,0,0,0,,one final glorious quest
+Dialogue: 0,0:01:02.38,0:01:04.61,Default,,0,0,0,,spread word of my grandeur
+Dialogue: 0,0:01:04.61,0:01:06.91,Default,,0,0,0,,and to each planet\Nof the imperium
+Dialogue: 0,0:01:06.91,0:01:09.01,Default,,0,0,0,,carry our most hallowed relic
+Dialogue: 0,0:01:09.01,0:01:12.11,Default,,0,0,0,,the eternal symbol of our people
+Dialogue: 0,0:01:12.11,0:01:16.08,Default,,0,0,0,,the sacred,\Nundying flame of Azeroff.
+Dialogue: 0,0:01:16.08,0:01:18.28,Default,,0,0,0,,[murmuring]
+Dialogue: 0,0:01:25.88,0:01:28.08,Default,,0,0,0,,[crashing]
+Dialogue: 0,0:01:32.45,0:01:34.15,Default,,0,0,0,,Nice shortcut.
+Dialogue: 0,0:01:34.15,0:01:36.35,Default,,0,0,0,,[grumbling]
+Dialogue: 0,0:01:38.48,0:01:40.21,Default,,0,0,0,,(Coop)\N'This doesn't look like\Nthe greater New Jersey'
+Dialogue: 0,0:01:40.21,0:01:41.54,Default,,0,0,0,,monster truck massacre.
+Dialogue: 0,0:01:41.55,0:01:45.28,Default,,0,0,0,,Coop, what did you press\Nthis time?
+Dialogue: 0,0:01:45.28,0:01:47.58,Default,,0,0,0,,Well, I just kind of..
+Dialogue: 0,0:01:50.78,0:01:53.48,Default,,0,0,0,,The flame of Azeroff..
+Dialogue: 0,0:01:53.48,0:01:55.91,Default,,0,0,0,,...our most beloved treasure.
+Dialogue: 0,0:01:55.91,0:01:59.58,Default,,0,0,0,,It has burned\Nfor thousands of years.
+Dialogue: 0,0:01:59.58,0:02:02.91,Default,,0,0,0,,He must face judgment.
+Dialogue: 0,0:02:02.91,0:02:07.44,Default,,0,0,0,,I have a new mission for those\Nthat would have my throne.
+Dialogue: 0,0:02:07.45,0:02:12.48,Default,,0,0,0,,'Whosoever brings me\Nthat mechanical abomination'
+Dialogue: 0,0:02:12.48,0:02:17.35,Default,,0,0,0,,that defiler, shall be emperor!
+Dialogue: 0,0:02:17.35,0:02:19.38,Default,,0,0,0,,[cheering]
+Dialogue: 0,0:02:23.18,0:02:25.08,Default,,0,0,0,,[engine revving]
+Dialogue: 0,0:02:26.88,0:02:29.08,Default,,0,0,0,,[theme song]
+Dialogue: 0,0:02:35.61,0:02:41.41,Default,,0,0,0,,♪ Living here in Jersey\Nfighting villains from afar ♪
+Dialogue: 0,0:02:41.41,0:02:47.91,Default,,0,0,0,,♪ You gotta find first gear\Nin your giant robot car ♪
+Dialogue: 0,0:02:47.91,0:02:51.04,Default,,0,0,0,,♪ You dig giant robots ♪
+Dialogue: 0,0:02:51.05,0:02:54.05,Default,,0,0,0,,♪ I dig giant robots ♪
+Dialogue: 0,0:02:54.05,0:02:57.12,Default,,0,0,0,,♪ We dig giant robots ♪
+Dialogue: 0,0:02:57.11,0:03:00.74,Default,,0,0,0,,♪ Chicks dig giant robots ♪
+Dialogue: 0,0:03:02.85,0:03:04.52,Default,,0,0,0,,♪ Nice ♪♪
+Dialogue: 0,0:03:11.25,0:03:13.72,Default,,0,0,0,,Where are we now?
+Dialogue: 0,0:03:13.71,0:03:15.31,Default,,0,0,0,,Well, it ain't Jersey.
+Dialogue: 0,0:03:15.31,0:03:17.71,Default,,0,0,0,,Why didn't you tell me\Nthe transpatial drive
+Dialogue: 0,0:03:17.71,0:03:19.28,Default,,0,0,0,,was still functional?
+Dialogue: 0,0:03:19.28,0:03:21.38,Default,,0,0,0,,I didn't know Megas had one.
+Dialogue: 0,0:03:21.38,0:03:22.91,Default,,0,0,0,,Now we're definitely\Ngonna be late
+Dialogue: 0,0:03:22.91,0:03:24.78,Default,,0,0,0,,for the monster truck finals.
+Dialogue: 0,0:03:24.78,0:03:28.61,Default,,0,0,0,,And the triumphant return\Nof the Carminator.
+Dialogue: 0,0:03:29.21,0:03:31.68,Default,,0,0,0,,Yeah. Carminator rocks.
+Dialogue: 0,0:03:31.68,0:03:34.31,Default,,0,0,0,,Just gotta find\Nthe right combo to get us back.
+Dialogue: 0,0:03:34.31,0:03:36.58,Default,,0,0,0,,Well, before you start\Npressing any..
+Dialogue: 0,0:03:38.98,0:03:40.21,Default,,0,0,0,,...buttons..
+Dialogue: 0,0:03:40.21,0:03:43.34,Default,,0,0,0,,[ominous music]
+Dialogue: 0,0:03:53.38,0:03:55.11,Default,,0,0,0,,[banging]
+Dialogue: 0,0:03:55.11,0:03:57.28,Default,,0,0,0,,Coop, stop!
+Dialogue: 0,0:03:57.71,0:03:59.74,Default,,0,0,0,,[beeping]
+Dialogue: 0,0:04:09.08,0:04:11.28,Default,,0,0,0,,[cheering]
+Dialogue: 0,0:04:12.28,0:04:14.88,Default,,0,0,0,,[laughing]\NYes!
+Dialogue: 0,0:04:17.71,0:04:19.98,Default,,0,0,0,,No!
+Dialogue: 0,0:04:19.98,0:04:21.48,Default,,0,0,0,,Oh, man.
+Dialogue: 0,0:04:21.48,0:04:24.45,Default,,0,0,0,,Carminator was just starting\Nto eat the cars.
+Dialogue: 0,0:04:24.45,0:04:26.88,Default,,0,0,0,,That's what makes him\Ntransform into a dinosaur
+Dialogue: 0,0:04:26.88,0:04:28.71,Default,,0,0,0,,and then he breathes fire,\Nand then--
+Dialogue: 0,0:04:28.71,0:04:32.84,Default,,0,0,0,,Carminator will have to wait.\NYou burnt out the drive.
+Dialogue: 0,0:04:32.85,0:04:34.35,Default,,0,0,0,,But I think we can fix it.
+Dialogue: 0,0:04:34.35,0:04:37.38,Default,,0,0,0,,Coop, pull out\Nthe transwarp interface.
+Dialogue: 0,0:04:37.38,0:04:39.18,Default,,0,0,0,,Right.
+Dialogue: 0,0:04:39.18,0:04:42.28,Default,,0,0,0,,What's a transwarp interface?
+Dialogue: 0,0:04:42.28,0:04:45.01,Default,,0,0,0,,The change holder?
+Dialogue: 0,0:04:45.01,0:04:48.18,Default,,0,0,0,,So that little thing can\Ntake you anywhere?
+Dialogue: 0,0:04:48.18,0:04:50.15,Default,,0,0,0,,It will as soon\Nas we repair it.
+Dialogue: 0,0:04:50.15,0:04:52.15,Default,,0,0,0,,Anywhere, huh?
+Dialogue: 0,0:04:52.15,0:04:55.32,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:04:59.81,0:05:01.81,Default,,0,0,0,,[crying]
+Dialogue: 0,0:05:03.58,0:05:05.61,Default,,0,0,0,,[girls screaming]
+Dialogue: 0,0:05:10.05,0:05:13.62,Default,,0,0,0,,Ah, coop, I was just getting\Nto the good part.
+Dialogue: 0,0:05:13.61,0:05:15.04,Default,,0,0,0,,[crash]
+Dialogue: 0,0:05:15.05,0:05:17.25,Default,,0,0,0,,Aah!
+Dialogue: 0,0:05:20.11,0:05:23.54,Default,,0,0,0,,Resist and the next hit\Nwill not be a warning.
+Dialogue: 0,0:05:23.55,0:05:28.15,Default,,0,0,0,,Dead or alive,\Nyou are coming with me.
+Dialogue: 0,0:05:28.15,0:05:29.95,Default,,0,0,0,,A million light-years from Earth
+Dialogue: 0,0:05:29.95,0:05:32.28,Default,,0,0,0,,and you still manage\Nto tick someone off.
+Dialogue: 0,0:05:32.28,0:05:33.38,Default,,0,0,0,,Coop!
+Dialogue: 0,0:05:33.38,0:05:34.88,Default,,0,0,0,,Whoa!
+Dialogue: 0,0:05:36.98,0:05:39.21,Default,,0,0,0,,Watch the paint, buddy.
+Dialogue: 0,0:05:42.98,0:05:44.05,Default,,0,0,0,,Huh?
+Dialogue: 0,0:05:44.05,0:05:46.25,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:05:46.58,0:05:48.61,Default,,0,0,0,,Yah!
+Dialogue: 0,0:05:50.75,0:05:52.15,Default,,0,0,0,,Can't we just run away?
+Dialogue: 0,0:05:52.15,0:05:55.18,Default,,0,0,0,,I ain't running from\Nno sucker-punching chump.
+Dialogue: 0,0:05:57.95,0:06:00.02,Default,,0,0,0,,How about just this once?
+Dialogue: 0,0:06:00.01,0:06:03.64,Default,,0,0,0,,Uh, how's that warp thing\Ncoming, Kiva?
+Dialogue: 0,0:06:03.65,0:06:04.72,Default,,0,0,0,,It's not ready yet.
+Dialogue: 0,0:06:04.71,0:06:07.14,Default,,0,0,0,,There is nothing to stop me\Nfrom assuming
+Dialogue: 0,0:06:07.15,0:06:09.68,Default,,0,0,0,,my rightful seat on the throne.
+Dialogue: 0,0:06:14.98,0:06:17.18,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:06:19.75,0:06:22.98,Default,,0,0,0,,You should have thought of that\Nbefore you left home!
+Dialogue: 0,0:06:22.98,0:06:25.08,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:06:25.08,0:06:27.85,Default,,0,0,0,,It's probably a big throne.
+Dialogue: 0,0:06:27.85,0:06:29.48,Default,,0,0,0,,Oh!
+Dialogue: 0,0:06:30.68,0:06:32.91,Default,,0,0,0,,[zapping]
+Dialogue: 0,0:06:32.91,0:06:37.21,Default,,0,0,0,,Following their transpatial\Nrift was a clever idea.
+Dialogue: 0,0:06:37.21,0:06:40.08,Default,,0,0,0,,I appreciate you finding them\Nfor me.
+Dialogue: 0,0:06:40.08,0:06:42.15,Default,,0,0,0,,Hey, thanks, buddy,\NI don't know what was up
+Dialogue: 0,0:06:42.15,0:06:43.58,Default,,0,0,0,,with that guy back there.
+Dialogue: 0,0:06:43.58,0:06:45.21,Default,,0,0,0,,Surrender, defiler
+Dialogue: 0,0:06:45.21,0:06:48.51,Default,,0,0,0,,or I'll tear your circuits\Nout at the core!
+Dialogue: 0,0:06:48.51,0:06:51.74,Default,,0,0,0,,Hey, who are you\Ncalling defiler?
+Dialogue: 0,0:06:51.75,0:06:53.65,Default,,0,0,0,,What's ``defiler`` mean?
+Dialogue: 0,0:06:55.58,0:06:58.55,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:07:05.68,0:07:07.71,Default,,0,0,0,,[explodes]
+Dialogue: 0,0:07:10.05,0:07:13.12,Default,,0,0,0,,You'll never have the throne.
+Dialogue: 0,0:07:13.11,0:07:15.38,Default,,0,0,0,,Why are they attacking\Neach other?
+Dialogue: 0,0:07:15.38,0:07:17.68,Default,,0,0,0,,Maybe we should ask them.
+Dialogue: 0,0:07:17.68,0:07:20.11,Default,,0,0,0,,[whooshing]
+Dialogue: 0,0:07:20.11,0:07:22.31,Default,,0,0,0,,[zapping]
+Dialogue: 0,0:07:23.05,0:07:25.25,Default,,0,0,0,,[zapping]
+Dialogue: 0,0:07:27.21,0:07:28.68,Default,,0,0,0,,Can we run away now?
+Dialogue: 0,0:07:28.68,0:07:31.81,Default,,0,0,0,,Hold on.\NThis might get a little ugly.
+Dialogue: 0,0:07:31.81,0:07:34.61,Default,,0,0,0,,Or a lot ugly.
+Dialogue: 0,0:07:34.61,0:07:36.68,Default,,0,0,0,,Coop, we have a problem.
+Dialogue: 0,0:07:36.68,0:07:38.51,Default,,0,0,0,,[beeping]
+Dialogue: 0,0:07:38.51,0:07:40.58,Default,,0,0,0,,That's the understatement\Nof the day.
+Dialogue: 0,0:07:40.58,0:07:44.15,Default,,0,0,0,,Oh, uh, don't worry.\NI got it covered.
+Dialogue: 0,0:07:44.15,0:07:46.78,Default,,0,0,0,,No, they have us covered.
+Dialogue: 0,0:07:49.71,0:07:53.51,Default,,0,0,0,,Fire starboard thrusters\Nto coordinates 9A Sigma 6.
+Dialogue: 0,0:07:53.51,0:07:54.91,Default,,0,0,0,,Fire who where?
+Dialogue: 0,0:07:54.91,0:07:58.54,Default,,0,0,0,,Go in there!
+Dialogue: 0,0:07:58.55,0:08:00.48,Default,,0,0,0,,The electrical energy\Nfrom that nebula
+Dialogue: 0,0:08:00.48,0:08:02.81,Default,,0,0,0,,might scramble\Ntheir targeting systems.
+Dialogue: 0,0:08:02.81,0:08:05.94,Default,,0,0,0,,[scoffs]\NLike that hasn't been done\Nin every sci-fi movie ever made.
+Dialogue: 0,0:08:05.95,0:08:07.22,Default,,0,0,0,,[whooshing]
+Dialogue: 0,0:08:07.21,0:08:09.44,Default,,0,0,0,,Let's hope these chumps\Ndon't got cable.
+Dialogue: 0,0:08:09.45,0:08:11.48,Default,,0,0,0,,[revving]
+Dialogue: 0,0:08:14.05,0:08:16.25,Default,,0,0,0,,[explosions]
+Dialogue: 0,0:08:19.95,0:08:21.12,Default,,0,0,0,,[revving]
+Dialogue: 0,0:08:21.11,0:08:23.24,Default,,0,0,0,,It's working.
+Dialogue: 0,0:08:23.25,0:08:26.75,Default,,0,0,0,,They can't track us as long\Nas we stay inside the nebula.
+Dialogue: 0,0:08:26.75,0:08:29.72,Default,,0,0,0,,Let's hope they're smart enough\Nto stay out there.
+Dialogue: 0,0:08:32.31,0:08:34.78,Default,,0,0,0,,Guess not. Here they come.
+Dialogue: 0,0:08:39.35,0:08:41.38,Default,,0,0,0,,[beeping]
+Dialogue: 0,0:08:42.08,0:08:44.41,Default,,0,0,0,,There you are.
+Dialogue: 0,0:08:50.38,0:08:52.41,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:08:53.58,0:08:55.61,Default,,0,0,0,,chink chink
+Dialogue: 0,0:09:02.08,0:09:03.38,Default,,0,0,0,,Hey, t hey can't tell who's who.
+Dialogue: 0,0:09:03.38,0:09:05.55,Default,,0,0,0,,Maybe we can slip\Nright past them.
+Dialogue: 0,0:09:05.55,0:09:07.35,Default,,0,0,0,,And miss all the fun?
+Dialogue: 0,0:09:07.35,0:09:10.42,Default,,0,0,0,,Fun? Coop, we're in the middle\Nof nowhere!
+Dialogue: 0,0:09:10.41,0:09:15.01,Default,,0,0,0,,Flying blind, and being hunted\Ndown by a pack of crazy robots.
+Dialogue: 0,0:09:15.01,0:09:17.41,Default,,0,0,0,,Yeah, it'll be just like\Nthat time at band camp
+Dialogue: 0,0:09:17.41,0:09:19.48,Default,,0,0,0,,{\i1}when they brought in{\i0}\N{\i1}the pinata.{\i0}
+Dialogue: 0,0:09:19.48,0:09:21.51,Default,,0,0,0,,[cheering]
+Dialogue: 0,0:09:24.45,0:09:26.95,Default,,0,0,0,,D'oh! My liver.
+Dialogue: 0,0:09:26.95,0:09:29.58,Default,,0,0,0,,That's what I'm afraid of.
+Dialogue: 0,0:09:29.58,0:09:31.58,Default,,0,0,0,,[whoosh]
+Dialogue: 0,0:09:39.65,0:09:41.65,Default,,0,0,0,,[crunch]
+Dialogue: 0,0:09:45.68,0:09:47.71,Default,,0,0,0,,[clanking]
+Dialogue: 0,0:09:51.41,0:09:53.44,Default,,0,0,0,,[explodes]
+Dialogue: 0,0:09:59.35,0:10:01.45,Default,,0,0,0,,clank
+Dialogue: 0,0:10:05.98,0:10:08.18,Default,,0,0,0,,[rattling]
+Dialogue: 0,0:10:10.98,0:10:13.31,Default,,0,0,0,,[whoosh]
+Dialogue: 0,0:10:13.31,0:10:14.41,Default,,0,0,0,,[laughs]
+Dialogue: 0,0:10:14.41,0:10:16.14,Default,,0,0,0,,Well, that wasn't so bad.
+Dialogue: 0,0:10:16.15,0:10:18.55,Default,,0,0,0,,Now, which way's Jersey?
+Dialogue: 0,0:10:18.55,0:10:20.58,Default,,0,0,0,,[explodes]
+Dialogue: 0,0:10:21.65,0:10:23.98,Default,,0,0,0,,I might consider\Nletting you go unharmed
+Dialogue: 0,0:10:23.98,0:10:28.98,Default,,0,0,0,,once I claim the throne,\Nif you come quietly, of course.
+Dialogue: 0,0:10:28.98,0:10:32.21,Default,,0,0,0,,Hey, pal, I don't do nothing\Nquietly.
+Dialogue: 0,0:10:32.21,0:10:35.71,Default,,0,0,0,,- No deal.\N- So be it.
+Dialogue: 0,0:10:35.71,0:10:37.74,Default,,0,0,0,,[rocket fires]
+Dialogue: 0,0:10:40.71,0:10:42.38,Default,,0,0,0,,[whoosh]
+Dialogue: 0,0:10:42.38,0:10:45.85,Default,,0,0,0,,- That's the best you can do?\N- Uh, coop?
+Dialogue: 0,0:10:47.65,0:10:49.55,Default,,0,0,0,,Oh, boy.
+Dialogue: 0,0:10:51.31,0:10:53.81,Default,,0,0,0,,All systems are shutting down.
+Dialogue: 0,0:10:53.81,0:10:55.61,Default,,0,0,0,,What'd you shoot me with, chump?
+Dialogue: 0,0:10:55.61,0:11:00.74,Default,,0,0,0,,An old distortion generator\Nthat ends this little farce.
+Dialogue: 0,0:11:00.75,0:11:02.78,Default,,0,0,0,,[engine stalling]
+Dialogue: 0,0:11:04.21,0:11:06.84,Default,,0,0,0,,So, about that deal\Nyou mentioned..
+Dialogue: 0,0:11:11.65,0:11:15.25,Default,,0,0,0,,I shall be emperor,\Nand no one will stop me.
+Dialogue: 0,0:11:15.25,0:11:17.68,Default,,0,0,0,,Not even you, Gyven.
+Dialogue: 0,0:11:17.68,0:11:19.71,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:11:22.95,0:11:25.42,Default,,0,0,0,,That prize is mine, Zandor.
+Dialogue: 0,0:11:25.41,0:11:27.28,Default,,0,0,0,,I captured it.
+Dialogue: 0,0:11:27.28,0:11:31.81,Default,,0,0,0,,Fool. The throne goes to the one\Nwho returns with him.
+Dialogue: 0,0:11:31.81,0:11:33.71,Default,,0,0,0,,Jeez. Talk about\Na grudge match.
+Dialogue: 0,0:11:33.71,0:11:37.04,Default,,0,0,0,,Woo, this is almost\Nas good as when Carminator
+Dialogue: 0,0:11:37.05,0:11:41.08,Default,,0,0,0,,was up against Truckzilla.
+Dialogue: 0,0:11:41.08,0:11:44.21,Default,,0,0,0,,[explodes]
+Dialogue: 0,0:11:44.21,0:11:46.68,Default,,0,0,0,,[metal creaking]
+Dialogue: 0,0:11:46.68,0:11:48.71,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:11:50.88,0:11:53.08,Default,,0,0,0,,[whooshing]
+Dialogue: 0,0:11:57.38,0:11:59.41,Default,,0,0,0,,[thudding]
+Dialogue: 0,0:12:00.81,0:12:02.84,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:12:05.08,0:12:08.21,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:12:15.58,0:12:17.61,Default,,0,0,0,,[explodes]
+Dialogue: 0,0:12:18.65,0:12:20.82,Default,,0,0,0,,The competition is over.
+Dialogue: 0,0:12:20.81,0:12:22.94,Default,,0,0,0,,I will be emperor.
+Dialogue: 0,0:12:22.95,0:12:25.88,Default,,0,0,0,,And I will be sick.
+Dialogue: 0,0:12:31.51,0:12:34.51,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:12:39.81,0:12:42.41,Default,,0,0,0,,Brave champion Zandor.
+Dialogue: 0,0:12:44.11,0:12:47.08,Default,,0,0,0,,Of all who were sent\Non this final task
+Dialogue: 0,0:12:47.08,0:12:49.05,Default,,0,0,0,,you alone have succeeded.
+Dialogue: 0,0:12:49.05,0:12:50.82,Default,,0,0,0,,Grr..
+Dialogue: 0,0:12:50.81,0:12:54.71,Default,,0,0,0,,You have brought he defiler\Nto face the Metal Maiden.
+Dialogue: 0,0:12:54.71,0:12:57.84,Default,,0,0,0,,Metal Maiden?\NThat doesn't sound too bad.
+Dialogue: 0,0:12:57.85,0:12:59.82,Default,,0,0,0,,[cheering]
+Dialogue: 0,0:12:59.81,0:13:01.84,Default,,0,0,0,,[heavy metal music]
+Dialogue: 0,0:13:08.58,0:13:14.48,Default,,0,0,0,,You shall be proclaimed\NEmperor of the Halcyon Worlds!
+Dialogue: 0,0:13:14.48,0:13:16.51,Default,,0,0,0,,[cheering]
+Dialogue: 0,0:13:19.85,0:13:22.85,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:13:32.88,0:13:35.08,Default,,0,0,0,,[clang clang]
+Dialogue: 0,0:13:36.75,0:13:38.52,Default,,0,0,0,,[cheering]
+Dialogue: 0,0:13:40.71,0:13:43.68,Default,,0,0,0,,Okay, red, how do we get\Nthat thing off Megas?
+Dialogue: 0,0:13:43.68,0:13:46.95,Default,,0,0,0,,There's no way to shut it down\Nwithout it exploding
+Dialogue: 0,0:13:46.95,0:13:49.12,Default,,0,0,0,,and taking us with it.
+Dialogue: 0,0:13:49.11,0:13:51.64,Default,,0,0,0,,This code is uncrackable.
+Dialogue: 0,0:13:51.65,0:13:54.22,Default,,0,0,0,,- Oh, yeah?\N- Oh, no.
+Dialogue: 0,0:13:55.38,0:13:58.58,Default,,0,0,0,,Coop, this requires\Na delicate touch.
+Dialogue: 0,0:14:01.25,0:14:03.45,Default,,0,0,0,,Uncrackable, huh?
+Dialogue: 0,0:14:04.35,0:14:06.38,Default,,0,0,0,,[banging]
+Dialogue: 0,0:14:08.75,0:14:10.78,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:14:14.65,0:14:15.68,Default,,0,0,0,,[crashing]
+Dialogue: 0,0:14:15.68,0:14:17.85,Default,,0,0,0,,How's that for a delicate touch?
+Dialogue: 0,0:14:19.85,0:14:21.05,Default,,0,0,0,,[engine starts]
+Dialogue: 0,0:14:21.05,0:14:23.38,Default,,0,0,0,,There we go!
+Dialogue: 0,0:14:26.71,0:14:29.38,Default,,0,0,0,,As emperor of the Halcyon World
+Dialogue: 0,0:14:29.38,0:14:33.38,Default,,0,0,0,,my first act will be\Nto destroy the defiler
+Dialogue: 0,0:14:33.38,0:14:37.28,Default,,0,0,0,,of the sacred undying flame\Nof Azeroff.
+Dialogue: 0,0:14:37.28,0:14:39.81,Default,,0,0,0,,Prepare for judgment.
+Dialogue: 0,0:14:39.81,0:14:42.94,Default,,0,0,0,,The Metal Maiden\Nshall avenge us!
+Dialogue: 0,0:14:42.95,0:14:45.32,Default,,0,0,0,,The Metal Maiden's a sword?
+Dialogue: 0,0:14:45.31,0:14:47.84,Default,,0,0,0,,The Metal Maiden's a sword!
+Dialogue: 0,0:14:47.85,0:14:50.08,Default,,0,0,0,,- Finished.\N- Let's get out of here.
+Dialogue: 0,0:14:50.08,0:14:52.21,Default,,0,0,0,,Hey, you guys have been\Ngreat and all
+Dialogue: 0,0:14:52.21,0:14:54.58,Default,,0,0,0,,but I got some\Ncar crushing to see.
+Dialogue: 0,0:14:54.58,0:14:57.35,Default,,0,0,0,,- Coop, you still have to--\N- We're out of here.
+Dialogue: 0,0:15:01.31,0:15:03.24,Default,,0,0,0,,Connect it to Megas.
+Dialogue: 0,0:15:03.25,0:15:05.32,Default,,0,0,0,,Is that what\Nit's supposed to do?
+Dialogue: 0,0:15:05.31,0:15:07.71,Default,,0,0,0,,I didn't hook it up\Nto the system yet.
+Dialogue: 0,0:15:07.71,0:15:11.71,Default,,0,0,0,,You just sent it on an endless\Nwarp cycle through space.
+Dialogue: 0,0:15:11.71,0:15:13.71,Default,,0,0,0,,We'll never find it.
+Dialogue: 0,0:15:13.71,0:15:15.58,Default,,0,0,0,,Oh, right.
+Dialogue: 0,0:15:15.58,0:15:18.88,Default,,0,0,0,,Well, where am I gonna\Nput my change now?
+Dialogue: 0,0:15:18.88,0:15:20.88,Default,,0,0,0,,[Metal Maiden clatters]
+Dialogue: 0,0:15:21.95,0:15:23.52,Default,,0,0,0,,Whoa!
+Dialogue: 0,0:15:27.48,0:15:30.31,Default,,0,0,0,,[clanks]
+Dialogue: 0,0:15:30.31,0:15:32.38,Default,,0,0,0,,boom
+Dialogue: 0,0:15:32.38,0:15:37.95,Default,,0,0,0,,You will pay for your crimes\Nagainst the sacred flame
+Dialogue: 0,0:15:37.95,0:15:40.08,Default,,0,0,0,,and my subjects.
+Dialogue: 0,0:15:40.08,0:15:42.85,Default,,0,0,0,,Listen here,\Nyou walking water heater
+Dialogue: 0,0:15:42.85,0:15:44.25,Default,,0,0,0,,you guys attacked me.
+Dialogue: 0,0:15:44.25,0:15:47.48,Default,,0,0,0,,- Nope. That was you.\N- You screwed up my warp drive.
+Dialogue: 0,0:15:47.48,0:15:48.51,Default,,0,0,0,,You did that, too.
+Dialogue: 0,0:15:48.51,0:15:50.71,Default,,0,0,0,,And you made me miss\Nthe monster truck
+Dialogue: 0,0:15:50.71,0:15:52.44,Default,,0,0,0,,combat of the century.
+Dialogue: 0,0:15:52.45,0:15:54.28,Default,,0,0,0,,Again, all you.
+Dialogue: 0,0:15:54.28,0:15:56.95,Default,,0,0,0,,Ya mind? I'm on a roll here.
+Dialogue: 0,0:15:56.95,0:16:00.18,Default,,0,0,0,,Right. What was I saying?
+Dialogue: 0,0:16:00.18,0:16:02.05,Default,,0,0,0,,Ah, forget it.
+Dialogue: 0,0:16:02.05,0:16:04.52,Default,,0,0,0,,[engine revs]
+Dialogue: 0,0:16:04.51,0:16:07.54,Default,,0,0,0,,Defiler, I shall..
+Dialogue: 0,0:16:07.55,0:16:09.42,Default,,0,0,0,,...smite...you?
+Dialogue: 0,0:16:13.05,0:16:16.62,Default,,0,0,0,,Anyone else want some of this?
+Dialogue: 0,0:16:16.61,0:16:18.64,Default,,0,0,0,,The emperor is slain.
+Dialogue: 0,0:16:18.65,0:16:23.72,Default,,0,0,0,,By destroying you,\NI will claim the throne.
+Dialogue: 0,0:16:25.35,0:16:26.35,Default,,0,0,0,,[explodes]
+Dialogue: 0,0:16:26.35,0:16:29.05,Default,,0,0,0,,D'oh!
+Dialogue: 0,0:16:29.05,0:16:31.88,Default,,0,0,0,,You'll pay for what you've done.
+Dialogue: 0,0:16:31.88,0:16:34.38,Default,,0,0,0,,Me? He shot him.
+Dialogue: 0,0:16:39.65,0:16:42.18,Default,,0,0,0,,Yah!
+Dialogue: 0,0:16:42.18,0:16:45.31,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:16:45.71,0:16:47.44,Default,,0,0,0,,Ah!
+Dialogue: 0,0:17:12.38,0:17:14.38,Default,,0,0,0,,[thuds]
+Dialogue: 0,0:17:16.98,0:17:19.75,Default,,0,0,0,,Destroy him, Gyven.
+Dialogue: 0,0:17:19.75,0:17:23.45,Default,,0,0,0,,Claim your place on the throne.
+Dialogue: 0,0:17:23.45,0:17:25.48,Default,,0,0,0,,[engine revs]
+Dialogue: 0,0:17:29.88,0:17:32.81,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:17:33.58,0:17:35.71,Default,,0,0,0,,Whoa-ho! Flames of fury!
+Dialogue: 0,0:17:35.71,0:17:37.28,Default,,0,0,0,,Rock on!
+Dialogue: 0,0:17:37.28,0:17:38.81,Default,,0,0,0,,Nice.
+Dialogue: 0,0:17:40.45,0:17:42.48,Default,,0,0,0,,[clanking]
+Dialogue: 0,0:17:47.35,0:17:49.75,Default,,0,0,0,,The flame of Azeroff.
+Dialogue: 0,0:17:49.75,0:17:52.68,Default,,0,0,0,,Wait!
+Dialogue: 0,0:17:52.68,0:17:53.85,Default,,0,0,0,,[revving]
+Dialogue: 0,0:17:53.85,0:17:55.88,Default,,0,0,0,,Aah!
+Dialogue: 0,0:18:01.98,0:18:04.68,Default,,0,0,0,,He has the flame of Azeroff.
+Dialogue: 0,0:18:07.98,0:18:10.55,Default,,0,0,0,,It has chosen him!
+Dialogue: 0,0:18:12.45,0:18:15.62,Default,,0,0,0,,I ain't done\Nwith you punks yet.
+Dialogue: 0,0:18:15.61,0:18:17.18,Default,,0,0,0,,Come on!
+Dialogue: 0,0:18:21.51,0:18:24.51,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:18:29.25,0:18:31.55,Default,,0,0,0,,Yeah, that's what I'm saying.
+Dialogue: 0,0:18:33.48,0:18:35.51,Default,,0,0,0,,[horn honking]
+Dialogue: 0,0:18:37.11,0:18:39.31,Default,,0,0,0,,[cheering]
+Dialogue: 0,0:18:40.75,0:18:44.18,Default,,0,0,0,,You are the duke, a-number one.
+Dialogue: 0,0:18:44.18,0:18:48.75,Default,,0,0,0,,Kneel before the might\Nand glory that is Jamie.
+Dialogue: 0,0:18:48.75,0:18:50.75,Default,,0,0,0,,[rock music]
+Dialogue: 0,0:18:50.75,0:18:53.75,Default,,0,0,0,,[laughter]
+Dialogue: 0,0:18:56.11,0:18:58.54,Default,,0,0,0,,Jamie. Oh.
+Dialogue: 0,0:18:58.55,0:19:02.65,Default,,0,0,0,,Mighty warrior,\Nyou have proven yourself worthy.
+Dialogue: 0,0:19:02.65,0:19:05.82,Default,,0,0,0,,'The sacred,\Nundying flame of Azeroff'
+Dialogue: 0,0:19:05.81,0:19:10.64,Default,,0,0,0,,has chosen you to bring\Nthe light back to our imperium.
+Dialogue: 0,0:19:10.65,0:19:15.65,Default,,0,0,0,,I now declare you emperor\Nof the Halcyon World.
+Dialogue: 0,0:19:15.65,0:19:17.78,Default,,0,0,0,,- What?\N- Yes!
+Dialogue: 0,0:19:17.78,0:19:19.81,Default,,0,0,0,,[cheering]
+Dialogue: 0,0:19:21.15,0:19:23.28,Default,,0,0,0,,Check it out. They love me.
+Dialogue: 0,0:19:23.28,0:19:25.91,Default,,0,0,0,,I think you can put\Nthe fists out now, Coop.
+Dialogue: 0,0:19:25.91,0:19:27.61,Default,,0,0,0,,Why would you want\Nto turn them off?
+Dialogue: 0,0:19:27.61,0:19:30.08,Default,,0,0,0,,Guess I better make\Na speech or something.
+Dialogue: 0,0:19:30.08,0:19:32.25,Default,,0,0,0,,[clears throat]
+Dialogue: 0,0:19:33.91,0:19:38.38,Default,,0,0,0,,Loyal subjects, seeing as how\Nyou made me emperor and all
+Dialogue: 0,0:19:38.38,0:19:41.01,Default,,0,0,0,,I guess I should repay\Nthe favor by lighting
+Dialogue: 0,0:19:41.01,0:19:43.48,Default,,0,0,0,,that fire you had going.
+Dialogue: 0,0:19:46.51,0:19:48.54,Default,,0,0,0,,[cheering]
+Dialogue: 0,0:19:51.65,0:19:53.68,Default,,0,0,0,,[fire roaring]
+Dialogue: 0,0:19:55.95,0:19:57.25,Default,,0,0,0,,[clamoring]
+Dialogue: 0,0:19:57.25,0:20:01.38,Default,,0,0,0,,Whoops. I got it! I got it!
+Dialogue: 0,0:20:01.38,0:20:02.38,Default,,0,0,0,,Ah..
+Dialogue: 0,0:20:02.38,0:20:06.65,Default,,0,0,0,,It's cool. No problem.\NOkay. Oh, boy.
+Dialogue: 0,0:20:10.31,0:20:14.08,Default,,0,0,0,,Wow. No wonder\Nthey call these flames undying.
+Dialogue: 0,0:20:14.08,0:20:16.41,Default,,0,0,0,,You guys got any water\Nor something?
+Dialogue: 0,0:20:19.91,0:20:24.64,Default,,0,0,0,,The emperor is infested\Nwith...humanoids!
+Dialogue: 0,0:20:24.65,0:20:27.25,Default,,0,0,0,,He'll infect our worlds.
+Dialogue: 0,0:20:27.25,0:20:30.72,Default,,0,0,0,,We must destroy the emperor.
+Dialogue: 0,0:20:30.71,0:20:32.88,Default,,0,0,0,,Uh, time to go.
+Dialogue: 0,0:20:33.78,0:20:35.81,Default,,0,0,0,,[whooshing]
+Dialogue: 0,0:20:41.35,0:20:43.38,Default,,0,0,0,,- There. Got it.\N- Coop.
+Dialogue: 0,0:20:43.38,0:20:47.05,Default,,0,0,0,,You turned that entire\Nkingdom into a burning ruin.
+Dialogue: 0,0:20:47.05,0:20:48.52,Default,,0,0,0,,I'm sure it will be fine.
+Dialogue: 0,0:20:48.51,0:20:51.61,Default,,0,0,0,,Besides, it was just\Na little fire.
+Dialogue: 0,0:20:55.61,0:20:57.64,Default,,0,0,0,,[explodes]
+Dialogue: 0,0:21:01.01,0:21:03.38,Default,,0,0,0,,I can't believe\NI was an emperor.
+Dialogue: 0,0:21:03.38,0:21:05.18,Default,,0,0,0,,Chicks dig that kind of stuff.
+Dialogue: 0,0:21:05.18,0:21:06.81,Default,,0,0,0,,You were an emperor?
+Dialogue: 0,0:21:06.81,0:21:10.01,Default,,0,0,0,,Ah, who wants to rule a planet\Nthat probably doesn't even have
+Dialogue: 0,0:21:10.01,0:21:13.18,Default,,0,0,0,,any decent monster truck\Nconventions anyway.
+Dialogue: 0,0:21:13.18,0:21:15.38,Default,,0,0,0,,[whooshing]
+Dialogue: 0,0:21:17.25,0:21:20.42,Default,,0,0,0,,[instrumental music]

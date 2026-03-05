@@ -1,0 +1,8 @@
+Video URL:
+https://adil33kadri.github.io/player/?list=https://raw.githubusercontent.com/adil33kadri/a15397e97b68a851/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://adil33kadri.github.io/player/?list=https://raw.githubusercontent.com/adil33kadri/a15397e97b68a851/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Toonworld4all.me): https://user-images.lasyhost.tech/subtitles/9ac7d3183d0b85d39ab13396fa441a40.ass
